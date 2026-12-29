@@ -74,6 +74,7 @@ CI перевіряє кожен PR (ERC, схема PDF, BOM, звіти `.docx
 │   ├── hardware/
 │   │   ├── kicad/               # проєкт KiCad: листи MCU, Gate Driver, Inverter, Power
 │   │   │   └── lib/parts/<PART>/ # символ, <PART>.pretty/ (footprint), 3D
+│   │   ├── fusion/              # корпус у Fusion 360: .f3z, збірка .step, кришки .stl
 │   │   ├── simulations/ltspice/ # симуляції вузлів
 │   │   └── datasheets/          # лише маніфест datasheets.txt, PDF — локально
 │   └── firmware/                # STM32CubeMX (.ioc) + CMake-проєкт + HAL
