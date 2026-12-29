@@ -34,6 +34,8 @@ fp-info-cache
 *.rpt
 *-drc.json
 *-erc.json
+# 3D-модель плати відтворюється: kicad-cli pcb export step
+**/kicad/*.step
 
 # ---------- LTspice: зберігаємо лише *.asc (схема) та *.plt (налаштування графіків) ----------
 *.raw

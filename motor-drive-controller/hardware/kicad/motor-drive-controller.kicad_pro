@@ -632,7 +632,7 @@
       "netlist": "",
       "plot": "../../../build/hardware/manufacturing/gerber/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "motor-drive-controller.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
