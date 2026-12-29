@@ -24,3 +24,7 @@
 *.xlsx          binary
 *.pdf           binary
 *.docx          binary
+*.f3d           binary
+*.f3z           binary
+*.stl           binary
+*.FCStd         binary
